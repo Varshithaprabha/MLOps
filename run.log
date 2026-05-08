@@ -1,0 +1,24 @@
+2026-05-08 14:53:47,553 - INFO - Job start timestamp
+2026-05-08 14:53:47,555 - INFO - Config loaded + validated (seed=42/window=5/version=v1)
+2026-05-08 14:53:47,587 - INFO - Rows loaded: 10000
+2026-05-08 14:53:47,587 - INFO - Processing steps (rolling mean)
+2026-05-08 14:53:47,607 - INFO - Processing steps (signal generation)
+2026-05-08 14:53:47,609 - INFO - Metrics summary: {"version": "v1", "rows_processed": 10000, "metric": "signal_rate", "value": 0.4964, "latency_ms": 55, "seed": 42, "status": "success"}
+2026-05-08 14:53:47,610 - INFO - Job end + status: success
+2026-05-08 14:58:23,791 - INFO - Job start timestamp
+2026-05-08 14:58:23,792 - INFO - Config loaded + validated (seed=42/window=5/version=v1)
+2026-05-08 14:58:23,814 - ERROR - Exception / validation error: Missing required column (close)
+2026-05-08 14:59:23,947 - INFO - Job start timestamp
+2026-05-08 14:59:23,949 - INFO - Config loaded + validated (seed=42/window=5/version=v1)
+2026-05-08 14:59:23,967 - INFO - Rows loaded: 10000
+2026-05-08 14:59:23,967 - INFO - Processing steps (rolling mean)
+2026-05-08 14:59:23,969 - INFO - Processing steps (signal generation)
+2026-05-08 14:59:23,971 - INFO - Metrics summary: {"version": "v1", "rows_processed": 10000, "metric": "signal_rate", "value": 0.4989, "latency_ms": 22, "seed": 42, "status": "success"}
+2026-05-08 14:59:23,972 - INFO - Job end + status: success
+2026-05-08 15:05:22,508 - INFO - Job start timestamp
+2026-05-08 15:05:22,511 - INFO - Config loaded + validated (seed=42/window=5/version=v1)
+2026-05-08 15:05:22,531 - INFO - Rows loaded: 10000
+2026-05-08 15:05:22,531 - INFO - Processing steps (rolling mean)
+2026-05-08 15:05:22,533 - INFO - Processing steps (signal generation)
+2026-05-08 15:05:22,534 - INFO - Metrics summary: {"version": "v1", "rows_processed": 10000, "metric": "signal_rate", "value": 0.4989, "latency_ms": 25, "seed": 42, "status": "success"}
+2026-05-08 15:05:22,536 - INFO - Job end + status: success

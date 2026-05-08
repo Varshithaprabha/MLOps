@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Data and logs
+# (Optional: sometimes you want to ignore these in real projects)
+# run.log
+# metrics.json
